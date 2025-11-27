@@ -1,0 +1,33 @@
+# Arquivo de configuração com credenciais
+esp32_wifi_monitor/config.h
+
+# Arquivos temporários do Arduino IDE
+*.ino.eep
+*.ino.elf
+*.ino.hex
+*.ino.map
+*.ino.with_bootloader.bin
+*.ino.partitions.bin
+*.ino.bin
+
+# Build do Arduino
+build/
+
+# Arquivos do sistema operacional
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs
+*.log
+
+# Backups
+*.bak
+*.backup
+*~
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
